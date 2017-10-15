@@ -1,5 +1,5 @@
 ## Why a new language?
-***
+
 
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/3/30/Java_programming_language_logo.svg/100px-Java_programming_language_logo.svg.png)
 

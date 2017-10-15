@@ -1,4 +1,3 @@
-## Golang - Features
 
 
 1. **Strong and statically typed**

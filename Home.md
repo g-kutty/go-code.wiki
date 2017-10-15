@@ -9,7 +9,7 @@
 
 **Easy to use, but slow [_interpreted language_]**
 ***
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRieVq-JyMBSAVcX5ohFJQFL9FAlfXqY2qU8t3_i37_23wIIb7Qmw)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCH6mLDz2iTKCUsgKWaa22SjmXlAXmUdZpajLVP6glEOKP1Fg2)
 
 **Complex type system, _Slow compile times_**
 ***

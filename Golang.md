@@ -8,6 +8,4 @@
     * Fast compile time
     * Garbage collected 
     * Build in concurrency
-    * Compile to standalone binaries 
-
-
+    * Compile to standalone binaries

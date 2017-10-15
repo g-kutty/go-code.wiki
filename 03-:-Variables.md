@@ -1,5 +1,4 @@
-**Golang-Variables**
-***
+
 
 * #### [Variable declaration](https://github.com/Kutty1995/golang/blob/master/variables/declaration.go)
 

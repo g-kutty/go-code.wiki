@@ -8,10 +8,10 @@
 
 > Easy to use, but slow [_interpreted language_]
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCH6mLDz2iTKCUsgKWaa22SjmXlAXmUdZpajLVP6glEOKP1Fg2)
+![](https://projects.eclipse.org/sites/default/files/cdt_logo_icon_0.png)
 
 > Complex type system, _Slow compile times_
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgYk7KB-CXuQytRlLnyUmKkUHV_TTcgvJrPF35zuFr5Y2bHWw8)
-
-> Concurrency?
+> ##
+> ##
+> ## Concurrency?

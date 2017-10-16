@@ -25,7 +25,7 @@
  * As short as reasonable
  * Longer names for longer lives
 
-> #### Type conversions
+> #### [Type conversions](https://github.com/Kutty1995/golang/blob/master/variables/type_conversions.go)
 
  * Destination type (variable)
  * Use `strconv` package for strings

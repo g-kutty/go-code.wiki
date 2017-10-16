@@ -1,6 +1,6 @@
 
 
- > ##### [Variable declaration](https://github.com/Kutty1995/golang/blob/master/variables/declaration.go)
+ > #### [Variable declaration](https://github.com/Kutty1995/golang/blob/master/variables/declaration.go)
 
 
  *  var foo int
@@ -8,15 +8,27 @@
  *  foo   := 20
 
 
->  ##### [Can’t redeclare variables, but can shadow them](https://github.com/Kutty1995/golang/blob/master/variables/shadowing.go)
+>  #### [Can’t redeclare variables, but can shadow them](https://github.com/Kutty1995/golang/blob/master/variables/shadowing.go)
 
-> ##### All variable must be used
+> #### All variable must be used
 
-> ##### [Visibility](https://github.com/Kutty1995/golang/blob/master/variables/visibility.go)
+> #### [Visibility](https://github.com/Kutty1995/golang/blob/master/variables/visibility.go)
 
  *  Lowercase first letter for package scope
  *  Uppercase first letter to export
  *  No private scope
+
+>  #### Naming conventions
+
+ * Pascal or camelCase
+ * Capitalize acronyms (HTTP, URL etc..)
+ * As short as reasonable
+ * Longer names for longer lives
+
+> #### Type conversions
+
+ * Destination type (variable)
+ * Use `strconv` package for strings
 
 
 

@@ -48,3 +48,18 @@
     * Arithmetic operations
  
        * Addition, subtraction, multiplication, division
+
+> #### [Text types](https://github.com/Kutty1995/golang/blob/master/primitives/text.go)
+
+  * Strings 
+        
+      * UTF-8
+      * Immutable
+      * Can be concatenated with plus(+) operator.
+      * Can be converted to []bytes
+  * Rune
+      
+      * UTF-32
+      * Alias for int32
+      * Special methods normally required to process
+          * eg. strings.Reader #ReadRune 

@@ -49,7 +49,7 @@
  
        * Addition, subtraction, multiplication, division
 
-> #### [Text types](https://play.golang.org/p/49d-s5LmZh)
+> #### [Text types](https://play.golang.org/p/D5jsVERdKU)
 
   * Strings 
         

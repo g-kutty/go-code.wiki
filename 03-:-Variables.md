@@ -1,6 +1,6 @@
 
 
- > #### [Variable declaration](https://github.com/Kutty1995/golang/blob/master/variables/declaration.go)
+ > #### [Variable declaration](https://play.golang.org/p/CJS077ODm-)
 
 
  *  var foo int

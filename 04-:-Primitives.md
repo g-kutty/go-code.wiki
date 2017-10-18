@@ -6,7 +6,7 @@
 
 > #### Numeric types
 
-  * #### [Integers](https://github.com/Kutty1995/golang/blob/master/primitives/numberic/integer.go)
+  * #### [Integers](https://play.golang.org/p/uEg424SfT8)
 
     * Signed integers
    
@@ -24,7 +24,7 @@
     * Zero value is 0 
     * Can't mix types in same family! (uint16+uint32 = error) 
 
- * #### [Floating point numbers](https://github.com/Kutty1995/golang/blob/master/primitives/numberic/float.go)
+ * #### [Floating point numbers](https://play.golang.org/p/yAgEDep1dn)
  
     *  Follow IEEE-754 standard 
     *  Zero value is 0
@@ -36,7 +36,7 @@
        * Mixed(13.7e12)
     * Arithmetic operations
        * Addition, subtraction, multiplication, division 
-  * #### [Complex numbers](https://github.com/Kutty1995/golang/blob/master/primitives/numberic/complex.go)
+  * #### [Complex numbers](https://play.golang.org/p/13jVGxGP6_)
     
     * Zero value is (0+0i)
     * 64 and 128 bit version
@@ -49,7 +49,7 @@
  
        * Addition, subtraction, multiplication, division
 
-> #### [Text types](https://github.com/Kutty1995/golang/blob/master/primitives/text.go)
+> #### [Text types](https://play.golang.org/p/49d-s5LmZh)
 
   * Strings 
         

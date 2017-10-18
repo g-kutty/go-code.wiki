@@ -1,10 +1,10 @@
-> #### [Boolean types](https://github.com/Kutty1995/golang/blob/master/primitives/boolean.go)
+> #### [Boolean types](https://play.golang.org/p/rPvRVBlQ7e)
 
   * Values are true or false
   * Not an alias for other types (e.g int)
   * Zero value is false
 
-> #### [Numeric types](https://github.com/Kutty1995/golang/tree/master/primitives/numberic)
+> #### Numeric types
 
   * #### [Integers](https://github.com/Kutty1995/golang/blob/master/primitives/numberic/integer.go)
 

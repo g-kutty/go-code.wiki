@@ -1,4 +1,5 @@
-
+> #### reasons of born new language
+***
 
 ![](https://github.com/Kutty1995/golang/blob/master/images/java_logo.jpg)
 
@@ -12,6 +13,7 @@
 
 > Complex type system, _Slow compile times_
 
-> ##
-> ##
-> ## Concurrency?
+
+
+***
+> #### Concurrency?

@@ -1,1 +1,1 @@
-Welcome to the golang wiki!
+![](https://github.com/Kutty1995/golang/blob/master/images/logo.jpeg)

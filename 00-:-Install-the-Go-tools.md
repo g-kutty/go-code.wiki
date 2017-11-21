@@ -32,6 +32,10 @@ export PATH=$PATH:$GOROOT/bin
 
 Check that Go is installed correctly by setting up a workspace and building a simple program, as follows.
 
+Create your [workspace](https://golang.org/doc/code.html#Workspaces) directory, $HOME/go. (If you'd like to use a different directory, you will need to [set the GOPATH environment variable](https://github.com/golang/go/wiki/SettingGOPATH))
+
+Next, make the directory src/hello inside your workspace, and in that directory create a file named hello.go that looks like:
+
 ```golang
 package main
 
@@ -41,3 +45,21 @@ func main() {
     fmt.Printf("hello, world\n")
 }
 ```
+
+Then build it with the go tool:
+
+```java
+$ cd $HOME/go/src/hello
+$ go buildIf you see the "hello, world" message then your Go installation is working.
+
+
+```
+
+The command above will build an executable named hello in the directory alongside your source code. Execute it to see the greeting:
+
+```java
+$ ./hello
+hello, world
+```
+
+If you see the "hello, world" message then your Go installation is working.

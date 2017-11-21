@@ -6,7 +6,7 @@
  tar -C /usr/local -xzf go$VERSION.$OS-$ARCH.tar.gz
 ```
 
-Choose the archive file appropriate for your installation. For instance, if you are installing Go version 1.2.1 for 64-bit x86 on Linux, the archive you wpackage main
+Choose the archive file appropriate for your installation. For instance, if you are installing Go version 1.2.1 for 64-bit x86 on Linux, the archive you want is called go1.2.1.linux-amd64.tar.gz.
 
 (Typically these commands must be run as root or through sudo.)
 

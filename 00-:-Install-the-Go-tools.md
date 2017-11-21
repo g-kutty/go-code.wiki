@@ -50,9 +50,7 @@ Then build it with the go tool:
 
 ```java
 $ cd $HOME/go/src/hello
-$ go buildIf you see the "hello, world" message then your Go installation is working.
-
-
+$ go build
 ```
 
 The command above will build an executable named hello in the directory alongside your source code. Execute it to see the greeting:

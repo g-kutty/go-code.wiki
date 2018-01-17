@@ -1,5 +1,12 @@
 ### Linux 
-      
+***    
+
+<a href="https://www.youtube.com/watch?v=PGq6CPff2EY&list=PLq9Ra239pNZC0MgMN4j6ZiPHv_c0UPnBX&index=2">
+    <img src="https://i.ytimg.com/vi/PGq6CPff2EY/hqdefault.jpg?sqp=-oaymwEWCKgBEF5IWvKriqkDCQgBFQAAiEIYAQ==&rs=AOn4CLBxYKAQOigmY2Z0c8dXCb_yshP5nA"/> 
+</a>
+
+
+
  [Download the archive](https://golang.org/dl/) and extract it into /usr/local, creating a Go tree in /usr/local/go. For example:
 
 ```java

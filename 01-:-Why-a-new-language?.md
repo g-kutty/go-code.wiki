@@ -1,7 +1,6 @@
 > #### reasons of born new language
 ***
 
-![sample](http://i3.ytimg.com/vi/OSPNUKoN81o/maxresdefault.jpg)
 ![](https://github.com/Kutty1995/golang/blob/master/images/java_logo.jpg)
 
 > Increasingly complex type system

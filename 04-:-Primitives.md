@@ -4,70 +4,99 @@
 
 ## [Boolean types](https://play.golang.org/p/rPvRVBlQ7e)
 
-   >   Values are true or false
+   *   Values are true or false
  
-   >   Not an alias for other types (e.g int)
+   *   Not an alias for other types (e.g int)
  
-   >   Zero value is false
+   *   Zero value is false
 
 ## Numeric types
 
   * ### [Integers](https://play.golang.org/p/uEg424SfT8)
 
-    >  Signed integers
+    *  Signed integers
    
-      * int type has varying size, but min 32 bits 
+       >
 
-      * 8 bit(int8) through 34 bit(int64)
+       > int type has varying size, but min 32 bits 
 
-    >  Unsigned integers 
+       > 8 bit(int8) through 34 bit(int64)
+
+    *  Unsigned integers 
   
-       *  8 bit (byte and uint8) through 32 bit (uint32)
+       >  8 bit (byte and uint8) through 32 bit (uint32)      
+       >
+                                          
 
-    >   Arithmetic operations 
-      
-       * Addition, subtraction, multiplication, division, remainder 
+    *  Arithmetic operations 
 
-    > Bit-wise operations 
-    > Zero value is 0 
-    > Can't mix types in same family! (uint16+uint32 = error) 
+       > Addition, subtraction, multiplication, division, remainder 
+       
+       >
+
+    * Bit-wise operations 
+
+    * Zero value is 0 
+
+    * Can't mix types in same family! (uint16+uint32 = error) 
 
  * ### [Floating point numbers](https://play.golang.org/p/yAgEDep1dn)
  
     *  Follow IEEE-754 standard 
+    
     *  Zero value is 0
+    
     *  32 and 64 bit version
+    
     *  Literal styles
         
-       * Decimal(3.14)
-       * Exponential(13e18 or 2E10)
-       * Mixed(13.7e12)
-    * Arithmetic operations
-       * Addition, subtraction, multiplication, division 
-  * ### [Complex numbers](https://play.golang.org/p/13jVGxGP6_)
-    
-    * Zero value is (0+0i)
-    * 64 and 128 bit version
-    * Built-in functions
+       > Decimal(3.14)
+      
+       > Exponential(13e18 or 2E10)
 
-       * `complex` - make complex number from two floats
-       * `real` - get real part as float
-       * `imag` - get imaginary part as float 
+       > Mixed(13.7e12)
+
+      >
+
+    * Arithmetic operations
+
+       > Addition, subtraction, multiplication, division 
+  
+* ### [Complex numbers](https://play.golang.org/p/13jVGxGP6_)
+    
+    *  Zero value is (0+0i)
+
+    *  64 and 128 bit version
+
+    *  Built-in functions
+
+       > `complex` - make complex number from two floats
+
+       > `real` - get real part as float
+
+       > `imag` - get imaginary part as float 
+    
     * Arithmetic operations
  
-       * Addition, subtraction, multiplication, division
+      > Addition, subtraction, multiplication, division
 
 ## [Text types](https://play.golang.org/p/D5jsVERdKU)
 
   * Strings 
         
-      * UTF-8
-      * Immutable
-      * Can be concatenated with plus(+) operator.
-      * Can be converted to []bytes
+      > UTF-8
+
+      > Immutable
+
+      > Can be concatenated with plus(+) operator.
+
+      > Can be converted to []bytes
+
   * Rune
       
-      * UTF-32
-      * Alias for int32
-      * Special methods normally required to process
-          * eg. strings.Reader #ReadRune 
+      > UTF-32
+
+      > Alias for int32
+
+      > Special methods normally required to process, 
+           eg. strings.Reader #ReadRune 

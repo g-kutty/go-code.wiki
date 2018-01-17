@@ -2,7 +2,7 @@
 ***    
 
 <a href="https://www.youtube.com/watch?v=PGq6CPff2EY&list=PLq9Ra239pNZC0MgMN4j6ZiPHv_c0UPnBX&index=2">
-    <img src="https://i.ytimg.com/vi/PGq6CPff2EY/hqdefault.jpg?sqp=-oaymwEWCKgBEF5IWvKriqkDCQgBFQAAiEIYAQ==&rs=AOn4CLBxYKAQOigmY2Z0c8dXCb_yshP5nA"/> 
+    <img src="http://i3.ytimg.com/vi/PGq6CPff2EY/maxresdefault.jpg" width="350" height="250" border="10"/> 
 </a>
 
 

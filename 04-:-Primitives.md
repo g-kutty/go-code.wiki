@@ -1,30 +1,38 @@
-> #### [Boolean types](https://play.golang.org/p/rPvRVBlQ7e)
+<a href="https://www.youtube.com/watch?v=e23ojoUOz-Y&index=4&list=PLq9Ra239pNZC0MgMN4j6ZiPHv_c0UPnBX">
+    <img src="https://www.youtube.com/yts/img/yt_1200-vfl4C3T0K.png" width="200" height="150" border="10"/> 
+</a>
 
-  * Values are true or false
-  * Not an alias for other types (e.g int)
-  * Zero value is false
+## [Boolean types](https://play.golang.org/p/rPvRVBlQ7e)
 
-> #### Numeric types
+   >   Values are true or false
+ 
+   >   Not an alias for other types (e.g int)
+ 
+   >   Zero value is false
 
-  * #### [Integers](https://play.golang.org/p/uEg424SfT8)
+## Numeric types
 
-    * Signed integers
+  * ### [Integers](https://play.golang.org/p/uEg424SfT8)
+
+    >  Signed integers
    
       * int type has varying size, but min 32 bits 
 
-      * 8 bit(int8) through 34 bit(int64)`
+      * 8 bit(int8) through 34 bit(int64)
+
+    >  Unsigned integers 
   
-    * Unsigned integers 
-  
-       * 8 bit (byte and uint8) through 32 bit (uint32)
-    * Arithmetic operations 
+       *  8 bit (byte and uint8) through 32 bit (uint32)
+
+    >   Arithmetic operations 
       
        * Addition, subtraction, multiplication, division, remainder 
-    * Bit-wise operations 
-    * Zero value is 0 
-    * Can't mix types in same family! (uint16+uint32 = error) 
 
- * #### [Floating point numbers](https://play.golang.org/p/yAgEDep1dn)
+    > Bit-wise operations 
+    > Zero value is 0 
+    > Can't mix types in same family! (uint16+uint32 = error) 
+
+ * ### [Floating point numbers](https://play.golang.org/p/yAgEDep1dn)
  
     *  Follow IEEE-754 standard 
     *  Zero value is 0
@@ -36,7 +44,7 @@
        * Mixed(13.7e12)
     * Arithmetic operations
        * Addition, subtraction, multiplication, division 
-  * #### [Complex numbers](https://play.golang.org/p/13jVGxGP6_)
+  * ### [Complex numbers](https://play.golang.org/p/13jVGxGP6_)
     
     * Zero value is (0+0i)
     * 64 and 128 bit version
@@ -49,7 +57,7 @@
  
        * Addition, subtraction, multiplication, division
 
-> #### [Text types](https://play.golang.org/p/D5jsVERdKU)
+## [Text types](https://play.golang.org/p/D5jsVERdKU)
 
   * Strings 
         

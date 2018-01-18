@@ -1,3 +1,8 @@
+<a href="https://www.youtube.com/watch?v=iF39i6GUjFA&index=7&list=PLq9Ra239pNZC0MgMN4j6ZiPHv_c0UPnBX">
+    <img src="https://www.youtube.com/yts/img/yt_1200-vfl4C3T0K.png" width="200" height="150" border="10"/> 
+</a>
+
+
 #### <u>[Maps](https://play.golang.org/p/Cxcmy1OvN9)</u>
 
    * Collection of value types that are accessed via keys.

@@ -1,0 +1,15 @@
+<a href="https://www.youtube.com/watch?v=oVD3jegRV9Y&index=9&list=PLq9Ra239pNZC0MgMN4j6ZiPHv_c0UPnBX">
+    <img src="https://www.youtube.com/yts/img/yt_1200-vfl4C3T0K.png" width="200" height="150" border="10"/> 
+</a>
+
+#### <u>For statement</u>
+
+   * Simple loops
+       
+      >  for initializer ; test ; incrementer {} <a href="https://play.golang.org/p/Q--WYchoRmO">(code)</a>
+
+      > for test {} <a href="https://play.golang.org/p/mib6A7t_sOL">(code)</a>
+
+      > for {}	<a href="https://play.golang.org/p/YMEnpPSjc7a">(code)</a>
+
+   * Exiting early

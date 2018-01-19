@@ -3,4 +3,11 @@
 </a>
 
 #### <u>[If Statement](https://play.golang.org/p/PcUfYA25eH4)</u>
+   
    * Initializer
+   * <a href="https://play.golang.org/p/3L1WQL_TqKY">Comparison Operators</a>
+   * <a href="https://play.golang.org/p/9AYozsjJcVX">Logical Operators</a>
+   * <a href="https://play.golang.org/p/Psbm4zFuRNN">Short circuiting</a>
+   * <a href="https://play.golang.org/p/SqtGL0Na4XR">If-else statements</a>
+   * <a href="https://play.golang.org/p/E3wPK9xQ3E7">If-else if statements</a>
+   * <a href="https://play.golang.org/p/tUal1hPKd6M">Equality and floats</a>

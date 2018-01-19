@@ -11,3 +11,13 @@
    * <a href="https://play.golang.org/p/SqtGL0Na4XR">If-else statements</a>
    * <a href="https://play.golang.org/p/E3wPK9xQ3E7">If-else if statements</a>
    * <a href="https://play.golang.org/p/tUal1hPKd6M">Equality and floats</a>
+
+#### <u>switch statement</u>
+
+   * <a href="https://play.golang.org/p/kvvk9pjKhd5">Switching on tags</a>
+   * <a href="https://play.golang.org/p/Um9gf4OO39X">Cases with multiple tests</a>
+   * <a href="https://play.golang.org/p/gBjnQmLI-Gk">Initializers</a>
+   * <a href="https://play.golang.org/p/egRROifx2Vp">Switches with no tag</a>
+   * <a href="https://play.golang.org/p/egRROifx2Vp">Fallthrough</a>
+   * <a href="https://play.golang.org/p/eoIxVDqadlz">Type switches</a>
+   * <a href="https://play.golang.org/p/AbIaAEASqnR">Breaking out early</a>

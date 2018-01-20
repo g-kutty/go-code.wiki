@@ -35,4 +35,27 @@
       > Received as a slice
 
       > func foo (bar string, baz ...int)
+
+#### <u>Return values </u>
+
+   * Single return values just list type <a href="https://play.golang.org/p/5QWVtN7LeLI">
+<img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+       
+       > func  foo () int
+   * Multiple return values list types surrounded by parentheses <a href="https://play.golang.org/p/oWTVcFcbypi">
+<img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+       > func  foo () (int, error)
+
+       > The (result type, error) paradigm is a very common idiom
+
+   * Can use named return values <a href="https://play.golang.org/p/uBZFVIwNB4h">
+<img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+       > Initializes returned variables
+
+       > Return using return keyword on its own
+
+   * Can return address of local variables <a href="hhttps://play.golang.org/p/iVSaVMmk6Er">
+<img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+       > Automatically promoted from local memory (stack) to shared memory (heap)
+
  	

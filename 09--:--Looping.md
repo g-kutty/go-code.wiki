@@ -15,3 +15,7 @@
    * Exiting early
      
      > <a href="https://play.golang.org/p/7qAiEcr9m49">break</a>
+
+     > <a href="https://play.golang.org/p/CmajaSp1BOv">continue</a>
+
+     > <a href="https://play.golang.org/p/SP_coLWm3by"></a> 

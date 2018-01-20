@@ -19,3 +19,7 @@
      > <a href="https://play.golang.org/p/CmajaSp1BOv">continue</a>
 
      > <a href="https://play.golang.org/p/SP_coLWm3by">labels</a> 
+
+   * Looping over collections
+
+     > Arrays, <a href="https://play.golang.org/p/brLsj0qOfE_E">slices</a>, <a href="https://play.golang.org/p/67AX5secX1A">maps</a>, strings, channels 

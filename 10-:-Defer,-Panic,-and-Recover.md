@@ -18,4 +18,21 @@
    * Arguments evaluated at time defer is executed , not at time of called function execution. <a href="https://play.golang.org/p/SjTC08p8yc3">
 <img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
 
+#### <u>Panic</u>
+
+   * Occur when program cannot continue at all
+
+       > Don’t use when file can’t opened, `unless` it is critical.
+
+       > Use for unrecoverable events - cannot open TCP port for web server. <a href="https://github.com/Kutty1995/golang/blob/master/control_flow/error_handling/panic/web_server.go">
+<img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+
+   * Function will stop executing	
+       
+       > Deferred function will still fire<a href="https://play.golang.org/p/AMiwaP_0I2d">
+<img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+
+   * If nothing handle panic, program will `exit`
+
+
 

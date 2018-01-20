@@ -7,5 +7,15 @@
    * Used to `delay` execution of a statement until function exits <a href="https://play.golang.org/p/u7hgzpimmQU">
 <img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
 
-   * Useful to group open and close functions together 	<a href="https://play.golang.org/p/u7hgzpimmQU">
+   * Useful to group open and close functions together 	<a href="https://github.com/Kutty1995/golang/blob/master/control_flow/error_handling/defer_demo/defer_close.go">
 <img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+
+       > Be careful in loops
+
+   * Run in LIFO(last in first out) order <a href="https://play.golang.org/p/fWJHU2iZT58">
+<img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+
+   * Arguments evaluated at time defer is executed , not at time of called function execution. <a href="https://play.golang.org/p/SjTC08p8yc3">
+<img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+
+

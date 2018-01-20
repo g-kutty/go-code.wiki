@@ -1,3 +1,11 @@
 <a href="https://www.youtube.com/watch?v=c78JEGBAopg&index=10&list=PLq9Ra239pNZC0MgMN4j6ZiPHv_c0UPnBX">
     <img src="https://www.youtube.com/yts/img/yt_1200-vfl4C3T0K.png" width="200" height="150" border="10"/> 
 </a>
+
+#### <u>Defer</u>
+
+   * Used to `delay` execution of a statement until function exits <a href="https://play.golang.org/p/u7hgzpimmQU">
+<img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+
+   * Useful to group open and close functions together 	<a href="https://play.golang.org/p/u7hgzpimmQU">
+<img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>

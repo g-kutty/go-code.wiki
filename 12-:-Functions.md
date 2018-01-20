@@ -58,4 +58,6 @@
 <img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
        > Automatically promoted from local memory (stack) to shared memory (heap)
 
+#### <u>Anonymous functions</u>
+
  	

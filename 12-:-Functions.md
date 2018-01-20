@@ -14,21 +14,22 @@
 
    * Comma delimited list of variables and types
       
-       > func  foo(bar string, baz int) <a href="https://play.golang.org/p/-JIcKxNeUXZ">
-<img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+      > func  foo(bar string, baz int) <a href="https://play.golang.org/p/-JIcKxNeUXZ">
+      <img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
 
    * Parameters of same type list type once
  
       > func  foo(bar, baz int)
 
-   * When pointers are passed in, the function can `change` the value in the caller  <a href="https://play.golang.org/p/Gr_fSYxiHoA">
-<img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+   * When pointers are passed in, the function can `change` the value in the caller  <a 
+     href="https://play.golang.org/p/Gr_fSYxiHoA">
+     <img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
 
 
       > This is always true for data of `slices` and `maps`
 
    * Use variadic parameters to send list of same types in <a href="https://play.golang.org/p/nk6Wlq5osgf">
-<img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+     <img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
 
       > Must be last parameter 
    
@@ -39,25 +40,39 @@
 #### <u>Return values </u>
 
    * Single return values just list type <a href="https://play.golang.org/p/5QWVtN7LeLI">
-<img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+     <img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
        
        > func  foo () int
-   * Multiple return values list types surrounded by parentheses <a href="https://play.golang.org/p/oWTVcFcbypi">
-<img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+   * Multiple return values list types surrounded by parentheses <a 
+     href="https://play.golang.org/p/oWTVcFcbypi">
+     <img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+
        > func  foo () (int, error)
 
        > The (result type, error) paradigm is a very common idiom
 
    * Can use named return values <a href="https://play.golang.org/p/uBZFVIwNB4h">
-<img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+     <img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+
        > Initializes returned variables
 
        > Return using return keyword on its own
 
    * Can return address of local variables <a href="hhttps://play.golang.org/p/iVSaVMmk6Er">
-<img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
-       > Automatically promoted from local memory (stack) to shared memory (heap)
+      <img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+       
+      > Automatically promoted from local memory (stack) to shared memory (heap)
 
 #### <u>Anonymous functions</u>
 
- 	
+   * Function don’t have names if they are:
+ 
+        > Immediately invoked
+            
+        ```go
+             func () {
+                    ….
+             }()
+        ```
+
+          

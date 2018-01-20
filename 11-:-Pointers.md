@@ -35,5 +35,5 @@
 
    * All assignment operations in go are `copy` operations
  
-   * Slices and maps contain internal pointers, so copies point to same underlying data
+   * <a href="https://play.golang.org/p/_IlBQChKbny">Slices</a> and <a href="https://play.golang.org/p/T8Hd6ujly9v">maps</a> contain internal pointers, so copies point to same underlying data
  

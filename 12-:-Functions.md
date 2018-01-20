@@ -5,11 +5,10 @@
 
 #### <u>Basic syntax</u>
 
-```go
-func foo() {
-       …
-}
-```
+   > func foo() {\
+       …\
+     }
+
 
 #### <u>Parameters</u>
 

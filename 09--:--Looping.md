@@ -18,4 +18,4 @@
 
      > <a href="https://play.golang.org/p/CmajaSp1BOv">continue</a>
 
-     > <a href="https://play.golang.org/p/SP_coLWm3by"></a> 
+     > <a href="https://play.golang.org/p/SP_coLWm3by">labels</a> 

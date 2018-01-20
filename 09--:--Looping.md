@@ -22,4 +22,4 @@
 
    * Looping over collections
 
-     > Arrays, <a href="https://play.golang.org/p/brLsj0qOfE_E">slices</a>, <a href="https://play.golang.org/p/67AX5secX1A">maps</a>, strings, channels 
+     > Arrays, <a href="https://play.golang.org/p/brLsj0qOfE_E">slices</a>, <a href="https://play.golang.org/p/67AX5secX1A">maps</a>, <a href="https://play.golang.org/p/ybrHxmTYZ-_Z">strings</a>, channels 

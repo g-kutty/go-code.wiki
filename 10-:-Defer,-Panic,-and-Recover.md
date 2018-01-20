@@ -34,5 +34,17 @@
 
    * If nothing handle panic, program will `exit`
 
+#### <u>Recover</u>
+
+   * Used to recover from panics
+
+   * Only useful in deferred functions  <a href="https://play.golang.org/p/5rehQIJJ66l">
+<img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+
+   * Current function will not attempt to continue, but higher functions in call stack will  <a href="https://play.golang.org/p/N_PFQXH5QpU">
+<img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+
+
+
 
 

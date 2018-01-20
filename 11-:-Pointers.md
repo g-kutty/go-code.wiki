@@ -2,10 +2,38 @@
     <img src="https://www.youtube.com/yts/img/yt_1200-vfl4C3T0K.png" width="200" height="150" border="10"/> 
 </a>
 
-#### <u>Creating Pointers</u>
+#### <a href="https://play.golang.org/p/PDUPSV_e0ee"><u>Creating Pointers</u></a>
 
    * Pointer type use an asterisk(*) as a prefix to type pointed to
   
        > `*int` - a pointer to an integer
    * Use addressof operator (&) to get address of variable
 
+#### <a href="https://play.golang.org/p/PDUPSV_e0ee"><u>Dereferencing pointers</u></a>
+   
+   * Dereferencing a pointer by preceding with an asterisk (*)
+
+   * Complex types (e.g structs) are `automatically` dereferenced
+
+#### <a href="https://play.golang.org/p/00mZVT4s88i"><u>Create pointer to objects</u></a>
+
+   * Can use the addressof operator (&) if value type already exists
+      
+       > ms := myStruct{foo : 42}
+     
+       > p := &ms
+
+   * Use addressof operator before initializer
+ 
+      > ms := &myStruct{foo : 42}
+   
+   * Use new keyword
+     
+     > Can’t initialize fields at the same time
+ 
+#### <u>Types with internal pointers</u>
+
+   * All assignment operations in go are `copy` operations
+ 
+   * Slices and maps contain internal pointers, so copies point to same underlying data
+ 

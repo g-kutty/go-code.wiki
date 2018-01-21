@@ -5,10 +5,7 @@
 
 #### <u>Basic syntax</u>
 
-   > func foo() {\
-       …\
-     }
-
+  <img src="https://github.com/Kutty1995/golang/blob/master/images/fun_1.png"/>
 
 #### <u>Parameters</u>
 
@@ -69,10 +66,10 @@
  
         > Immediately invoked
             
-        ```go
-             func () {
-                    ….
-             }()
-        ```
+       <img src="https://github.com/Kutty1995/golang/blob/master/images/fun_2.png"/>
+  
+       > Assigned to a variable or passed as an argument to a function	
+       
+       <img src="https://github.com/Kutty1995/golang/blob/master/images/fun_3.png"/>
 
           

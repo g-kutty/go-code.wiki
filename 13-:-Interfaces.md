@@ -17,3 +17,5 @@
 
    * var wc WriterCloser = NewBufferedWriterCloser()
    * bwc := wc.(*BufferedWriterCloser)
+
+#### <u>empty interface</u> 

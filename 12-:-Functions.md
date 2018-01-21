@@ -72,4 +72,10 @@
        
        <img src="https://github.com/Kutty1995/golang/blob/master/images/fun_3.png"/>
 
-          
+ 
+#### <u>Functions as types</u>
+
+   * Can assign functions to variables or use as arguments and return values in functions
+   * Type signature is like function signature, with no parameter names
+ 
+       >  var f func (string, string, int) (int, error)

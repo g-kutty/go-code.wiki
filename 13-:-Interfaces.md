@@ -3,6 +3,10 @@
 </a>
 
 
-#### <u> Basic </u>
+#### <a href="https://play.golang.org/p/x1SXYAfE01w"><u> Basic </u></a>
+
 
    <img src="https://github.com/Kutty1995/golang/blob/master/images/interface_1.png" />
+
+
+#### <a href=""><u>Composing interfaces</u></a>

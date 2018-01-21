@@ -60,7 +60,7 @@
        
       > Automatically promoted from local memory (stack) to shared memory (heap)
 
-#### <u>Anonymous functions</u>
+#### <a href="https://play.golang.org/p/8OvMH595gVT"> <u>Anonymous functions</u></a>
 
    * Function don’t have names if they are:
  
@@ -73,7 +73,7 @@
        <img src="https://github.com/Kutty1995/golang/blob/master/images/fun_3.png"/>
 
  
-#### <u>Functions as types</u>
+#### <a href="https://play.golang.org/p/W2x6GgpD8Rw"><u>Functions as types</u></a>
 
    * Can assign functions to variables or use as arguments and return values in functions
    * Type signature is like function signature, with no parameter names

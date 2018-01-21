@@ -79,3 +79,18 @@
    * Type signature is like function signature, with no parameter names
  
        >  var f func (string, string, int) (int, error)
+
+#### <u>Methods</u>
+
+   * Function that executes in context of type
+    
+   * Format
+     
+        <img src="https://github.com/Kutty1995/golang/blob/master/images/fun_4.png"></img>
+   
+   * Receiver can be value or pointer
+        > Value receiver gets copy of type  <a href="https://play.golang.org/p/PbSglDTqRfK">
+     <img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+
+        > Pointer receiver gets pointer to type <a href="https://play.golang.org/p/XLEj9_0yPRL">
+     <img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>

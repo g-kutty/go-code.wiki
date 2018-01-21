@@ -25,3 +25,11 @@
 #### <a href="https://play.golang.org/p/_13o9X-vE3J"><u>type switches</u></a>
 
    > <img src="https://github.com/Kutty1995/golang/blob/master/images/interface_3.png"/>
+
+#### <u>implementing with values vs. pointers</u>
+  
+   * Method set of value is all methods with value receivers <a href="https://play.golang.org/p/OblCwVSIoud">
+      <img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+
+   * Method set of pointer is all methods, regardless of receiver type <a href="https://play.golang.org/p/WxcOyXR01_8">
+      <img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>

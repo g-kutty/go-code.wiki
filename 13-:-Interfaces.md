@@ -24,4 +24,4 @@
 
 #### <a href=""><u>type switches</u></a>
 
-   > <img src="https://github.com/Kutty1995/golang/blob/master/images/interface_3.png" width=250 height=200 />
+   > <img src="https://github.com/Kutty1995/golang/blob/master/images/interface_3.png"/>

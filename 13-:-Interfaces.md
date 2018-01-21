@@ -22,6 +22,6 @@
 
    * var i interface{} = 0
 
-#### <a href=""><u>type switches</u></a>
+#### <a href="https://play.golang.org/p/_13o9X-vE3J"><u>type switches</u></a>
 
    > <img src="https://github.com/Kutty1995/golang/blob/master/images/interface_3.png"/>

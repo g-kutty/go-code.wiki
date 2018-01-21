@@ -19,3 +19,5 @@
    * bwc := wc.(*BufferedWriterCloser)
 
 #### <u>empty interface</u> 
+
+   * var i interface{} = 0

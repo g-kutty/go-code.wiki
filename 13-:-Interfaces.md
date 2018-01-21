@@ -3,6 +3,6 @@
 </a>
 
 
-#### <u> Basic </u>
+### <u> Basic </u>
 
-   <img src="https://github.com/Kutty1995/golang/blob/master/images/interface_1.png"/>
+   <img src="https://github.com/Kutty1995/golang/blob/master/images/interface_1.png" width=425 hight=325 bordor=10/>

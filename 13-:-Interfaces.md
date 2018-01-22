@@ -33,3 +33,15 @@
 
    * Method set of pointer is all methods, regardless of receiver type <a href="https://play.golang.org/p/WxcOyXR01_8">
       <img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+
+#### <u>Best practices</u>
+
+   * Use many, small interfaces
+
+       > Single method interfaces are some of the most powerful and flexible
+
+       * io.Writer, io.Reader
+
+   * Don’t export interfaces for types that will be consumed
+   * Do export interfaces for types that will be used by packages
+   * Design functions and methods to receive interfaces whenever possible

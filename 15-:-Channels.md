@@ -11,7 +11,9 @@
    * Receive message from channel
 
         > val :=  <- ch
-   * Can have multiple senders and receivers
+   * Can have multiple senders and receivers<a href="https://github.com/Kutty1995/golang/blob/master/parallelism/channels/multiple_ss_rs.go">
+<img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+
 
 #### <a href="https://github.com/Kutty1995/golang/blob/master/parallelism/channels/restricting_data_flow.go"><u>Restricting data flow</u></a>
 

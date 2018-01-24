@@ -1,4 +1,4 @@
-#### <u>Basics</u>
+#### <a href="https://github.com/Kutty1995/golang/blob/master/parallelism/channels/create.go"><u>Basics</u></a>
 
    * Create a channel with `make` command.
      
@@ -13,7 +13,7 @@
         > val :=  <- ch
    * Can have multiple senders and receivers
 
-#### <u>Restricting data flow</u>
+#### <a href="https://github.com/Kutty1995/golang/blob/master/parallelism/channels/restricting_data_flow.go"><u>Restricting data flow</u></a>
 
    * Channels can be cast into `send-only` or `receive-only` versions
 
@@ -21,7 +21,7 @@
 
        > Receive only : <- chan int
 
-#### <u>Buffered channels</u>
+#### <a href="https://github.com/Kutty1995/golang/blob/master/parallelism/channels/bufferd.go"><u>Buffered channels</u></a>
 
    * Channels block `sender` side till receiver is available
 
@@ -33,13 +33,13 @@
 
    * Use buffered channels when sender and receiver have symmetric loading
 
-#### <u>For range</u>
+#### <a href="https://github.com/Kutty1995/golang/blob/master/parallelism/channels/bufferd.go"> <u>For range</u></a>
 
    * Use to monitor channel and process messages as they arrive
 
    * Loops exits when channel is closed
 
-#### <u>Select statement</u>
+#### <a href="https://github.com/Kutty1995/golang/blob/master/parallelism/channels/select.go"><u>Select statement</u></a>
 
    * Allows goroutines to monitor several channels at once
 

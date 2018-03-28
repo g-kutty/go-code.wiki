@@ -13,7 +13,7 @@
  *  foo   := 20
 
 
-> #### [Can’t redeclare variables, but can shadow them](https://play.golang.org/p/lm_Iu_fST2)
+> #### [Can’t redeclare variables, but can shadow them](https://play.golang.org/p/LVSo0Cf5_Q2)
 
 > #### All variable must be used
 

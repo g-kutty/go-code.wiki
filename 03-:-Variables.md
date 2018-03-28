@@ -30,7 +30,7 @@
  * As short as reasonable
  * Longer names for longer lives
 
-> #### [Type conversions](https://play.golang.org/p/8TyhZkqBYI)
+> #### [Type conversions](https://play.golang.org/p/b5tG9F1wGyB)
 
  * Destination type (variable)
  * Use `strconv` package for strings

@@ -17,7 +17,7 @@
 
 > #### All variable must be used
 
-> #### [Visibility](https://play.golang.org/p/ZYfNsvsCXK)
+> #### [Visibility](https://play.golang.org/p/ELl4btDxCgF)
 
  *  Lowercase first letter for package scope
  *  Uppercase first letter to export

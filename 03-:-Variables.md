@@ -5,7 +5,7 @@
 
 
 
- > #### [Variable declaration](https://play.golang.org/p/VsAY4cGEzS)
+ > #### [Variable declaration](https://play.golang.org/p/9DL5_YgjyzN)
 
 
  *  var foo int

@@ -23,7 +23,7 @@
  *  Uppercase first letter to export
  *  No private scope
 
->  #### [Naming conventions](https://play.golang.org/p/frBQTC7pqQ)
+>  #### [Naming conventions](https://github.com/SGKutty/golang/blob/master/variables/naming_conventions.go)
 
  * Pascal or camelCase
  * Capitalize acronyms (HTTP, URL etc..)

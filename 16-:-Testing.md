@@ -8,3 +8,11 @@
 
 * Here's a <a href="https://github.com/SGKutty/golang/blob/master/testing/addition_test.go">unit test</a> to 
   check addition:
+
+* Characteristics of a Golang test function:
+
+    * The first and only parameter needs to be <a href="https://golang.org/pkg/testing/#pkg-overview">t 
+      *testing.T</a>
+    * It begins with the word <a href="https://golang.org/pkg/testing/#pkg-overview">Test</a> followed by a word 
+      or phrase starting with a capital letter
+    * Calls `t.Error` or <a href="https://golang.org/pkg/testing/#T.Fail">t.Fail</a> to indicate a failure

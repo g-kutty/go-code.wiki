@@ -19,3 +19,5 @@
       href="https://golang.org/pkg/testing/#T.Fail">t.Fail</a> to indicate a failure
 
     * <a href="t.Log can be used to provide non-failing debug information">t.Log</a> can be used to provide non-failing debug information
+
+    * Must be saved in a file named `something_test.go` such as: addition_test.go

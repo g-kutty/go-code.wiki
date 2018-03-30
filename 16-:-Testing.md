@@ -17,3 +17,5 @@
       or phrase starting with a capital letter
     * Calls <a href="https://golang.org/pkg/testing/#T.Error">t.Error</a> or <a 
       href="https://golang.org/pkg/testing/#T.Fail">t.Fail</a> to indicate a failure
+
+    * <a href="t.Log can be used to provide non-failing debug information">t.Log</a> can be used to provide non-failing debug information

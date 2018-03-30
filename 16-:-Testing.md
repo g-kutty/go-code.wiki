@@ -15,4 +15,5 @@
       *testing.T</a>
     * It begins with the word <a href="https://golang.org/pkg/testing/#pkg-overview">Test</a> followed by a word 
       or phrase starting with a capital letter
-    * Calls `t.Error` or <a href="https://golang.org/pkg/testing/#T.Fail">t.Fail</a> to indicate a failure
+    * Calls <a href="https://golang.org/pkg/testing/#T.Error">t.Error</a> or <a 
+      href="https://golang.org/pkg/testing/#T.Fail">t.Fail</a> to indicate a failure

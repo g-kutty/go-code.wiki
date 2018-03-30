@@ -80,7 +80,7 @@
  
       > Addition, subtraction, multiplication, division
 
-## [Text types](https://play.golang.org/p/D5jsVERdKU)
+## [Text types](https://play.golang.org/p/IoH5m7Cjedn)
 
   * Strings 
         

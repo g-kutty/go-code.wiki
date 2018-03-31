@@ -21,3 +21,8 @@
     * <a href="t.Log can be used to provide non-failing debug information">t.Log</a> can be used to provide non-failing debug information
 
     * Must be saved in a file named something_test.go such as: addition_test.go
+
+* Test tables
+
+    * The concept of <a href="https://github.com/SGKutty/golang/blob/master/testing/table_test.go">test tables 
+      </a> is a set (slice array) of test input and output values. 

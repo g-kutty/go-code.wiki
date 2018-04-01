@@ -39,7 +39,7 @@
 
     * <a href="https://golang.org/pkg/testing/">go test</a>
 
-    * go test -v for robusticity
+    * `go test -v` for robusticity
 
     * We can run specific test function by using <a href="https://golang.org/pkg/testing/#hdr-S 
       ubtests_and_Sub_benchmarks">go test -run TestXxx</a>
@@ -50,6 +50,6 @@
 
     * Generating an HTML <a href="https://blog.golang.org/cover">coverage</a> report
 
-        * go test -coverprofile cover.out
-        * go tool cover -html conver.out 
+        * `go test -coverprofile cover.out`
+        * `go tool cover -html conver.out`
  

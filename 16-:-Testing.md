@@ -26,3 +26,12 @@
 
     * The concept of <a href="https://github.com/SGKutty/golang/blob/master/testing/table_test.go">test tables 
       </a> is a set (slice array) of test input and output values. 
+
+* Run go tests files
+
+    * <a href="https://golang.org/pkg/testing/">go test</a>
+
+    * go test -v for robusticity
+
+    * We can run specific test function by using <a href="https://golang.org/pkg/testing/#hdr-S 
+      ubtests_and_Sub_benchmarks">go test -run TestXxx</a>

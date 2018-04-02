@@ -12,7 +12,7 @@
       > for test {} <a href="https://play.golang.org/p/mib6A7t_sOL">
 <img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
 
-      > for {}	<a href="https://play.golang.org/p/YMEnpPSjc7a">
+      > for {}	<a href="https://play.golang.org/p/XtVcmT9lrPA">
 <img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
 
    * Exiting early

@@ -13,7 +13,7 @@
    
    > camelCase for internal constants
 
-#### <u>[Typed Constants](https://play.golang.org/p/9_4xqhbRBI)</u>
+#### <u>[Typed Constants](https://play.golang.org/p/6Rz30mVm41N)</u>
 
 * Typed constants work like immutable variables
 * Can interoperate  only with same types

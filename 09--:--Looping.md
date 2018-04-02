@@ -7,13 +7,16 @@
    * Simple loops
        
       >  for initializer ; test ; incrementer {} <a href="https://play.golang.org/p/Q--WYchoRmO">
-<img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+         <img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/> 
+         </a>
 
       > for test {} <a href="https://play.golang.org/p/mib6A7t_sOL">
-<img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+        <img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/> 
+        </a>
 
       > for {}	<a href="https://play.golang.org/p/XtVcmT9lrPA">
-<img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
+        <img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/> 
+        </a>
 
    * Exiting early
      
@@ -26,9 +29,9 @@
    * Looping over collections
 
      > Arrays, 
-<a href="https://play.golang.org/p/brLsj0qOfE_E">slices</a>, 
-<a href="https://play.golang.org/p/67AX5secX1A">maps</a>, 
-<a href="https://play.golang.org/p/ybrHxmTYZ-_Z">strings</a>, 
-channels 
+       <a href="https://play.golang.org/p/brLsj0qOfE_E">slices</a>, 
+       <a href="https://play.golang.org/p/67AX5secX1A">maps</a>, 
+       <a href="https://play.golang.org/p/IkKHUG9mheV">strings</a>, 
+       channels 
 
      > for k, v := range collection {}  

@@ -55,7 +55,7 @@
 
        > Return using return keyword on its own
 
-   * Can return address of local variables <a href="hhttps://play.golang.org/p/iVSaVMmk6Er">
+   * Can return address of local variables <a href="https://play.golang.org/p/iVSaVMmk6Er">
       <img src="https://github.com/Kutty1995/golang/blob/master/images/redirection.png" width=20 height=15/></a>
        
       > Automatically promoted from local memory (stack) to shared memory (heap)

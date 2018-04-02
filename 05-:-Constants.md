@@ -18,7 +18,7 @@
 * Typed constants work like immutable variables
 * Can interoperate  only with same types
 
-#### <u>[UnTyped Constants](https://play.golang.org/p/_X6gr9eEDS)</u>
+#### <u>[UnTyped Constants](https://play.golang.org/p/dDgcZb9gLnA)</u>
 
 * Untyped constants work like literals
 * can interoperate with similar types

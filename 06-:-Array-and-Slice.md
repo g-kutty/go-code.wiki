@@ -4,7 +4,7 @@
 
 
 
-#### <u>[Arrays](https://play.golang.org/p/kvlQ_Eq1hb)</u>
+#### <u>[Arrays](https://play.golang.org/p/QDbPAw7ThvO)</u>
 
   * Collection of items with same type
   * Fixed size
@@ -21,7 +21,7 @@
   * `len` function returns size of array
   * Copies refer to different underlying data
 
-#### <u>[Slice](https://play.golang.org/p/-a7lR4ov0j)</u>
+#### <u>[Slice](https://play.golang.org/p/olE8BJx6dgW)</u>
 
   * Backend by array
   * Creation styles

@@ -12,7 +12,7 @@
 
 ## Numeric types
 
-  * ### [Integers](https://play.golang.org/p/K23edCKh2-j)
+  * ### [Integers](https://play.golang.org/p/Dtpj5AG41cA)
 
     *  Signed integers
    

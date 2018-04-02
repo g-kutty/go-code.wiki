@@ -23,7 +23,7 @@
 * Untyped constants work like literals
 * can interoperate with similar types
 
-#### <u>[Enumerated Constants](https://play.golang.org/p/643bTJhKdB)</u>
+#### <u>[Enumerated Constants](https://play.golang.org/p/AiWOy1Kb_Nw)</u>
 
 * Special symbol `iota` allows related constants to be created easily
 * `Iota` start at 0 in each const block and increments by one

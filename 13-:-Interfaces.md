@@ -9,7 +9,7 @@
    > <img src="https://github.com/Kutty1995/golang/blob/master/images/interface_1.png" />
 
 
-#### <a href="https://play.golang.org/p/QdtoAZHVmB7"><u>Composing interfaces</u></a>
+#### <a href="https://play.golang.org/p/1_9XTKCkpFU"><u>Composing interfaces</u></a>
 
    > <img src="https://github.com/Kutty1995/golang/blob/master/images/interface_2.png" />
 

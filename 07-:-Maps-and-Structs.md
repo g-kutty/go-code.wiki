@@ -3,7 +3,7 @@
 </a>
 
 
-#### <u>[Maps](https://play.golang.org/p/Cxcmy1OvN9)</u>
+#### <u>[Maps](https://play.golang.org/p/oHWN7u0Zisq)</u>
 
    * Collection of value types that are accessed via keys.
    * Created via `literals` or via `make` function.
@@ -13,7 +13,7 @@
    * Check for presence with `value`, `ok` from default.
    * Multiple assignments refer to same underlying data.
 
-#### <u>[Structs](https://play.golang.org/p/Hl5JGKoRZV)</u>
+#### <u>[Structs](https://play.golang.org/p/D5A60MypCLc)</u>
 
    *  Collection of `disparate` da<u>tatypes that describe single concept.
    *  Keyed by named fields

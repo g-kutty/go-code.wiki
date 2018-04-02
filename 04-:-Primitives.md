@@ -40,7 +40,7 @@
 
     * Can't mix types in same family! (uint16+uint32 = error) 
 
- * ### [Floating point numbers](https://play.golang.org/p/g8Ca9tydgDf)
+ * ### [Floating point numbers](https://play.golang.org/p/bwv7vmqvAOO)
  
     *  Follow IEEE-754 standard 
     

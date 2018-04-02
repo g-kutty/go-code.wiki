@@ -73,7 +73,7 @@
        <img src="https://github.com/Kutty1995/golang/blob/master/images/fun_3.png"/>
 
  
-#### <a href="https://play.golang.org/p/W2x6GgpD8Rw"><u>Functions as types</u></a>
+#### <a href="https://play.golang.org/p/RDmcrKYZpiZ"><u>Functions as types</u></a>
 
    * Can assign functions to variables or use as arguments and return values in functions
    * Type signature is like function signature, with no parameter names

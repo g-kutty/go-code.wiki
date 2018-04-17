@@ -2,26 +2,34 @@
     <img src="https://www.youtube.com/yts/img/yt_1200-vfl4C3T0K.png" width="200" height="150" border="10"/> 
 </a>
 
-#### ◉  Linux, Mac OS X, and FreeBSD tarballs
+ ◉  Linux, Mac OS X, and FreeBSD tarballs
 
+&nbsp;
 
-➭ [Download the archive](https://golang.org/dl/) and extract it into `/usr/local`, 
+1. [Download the archive](https://golang.org/dl/) and extract it into `/usr/local`
 
-- creating a Go tree in `/usr/local/go` For example:
+    ➭ creating a Go tree in `/usr/local/go` For example:
 
-- tar -C /usr/local -xzf go$VERSION.$OS-$ARCH.tar.gz
+    ➭ tar -C /usr/local -xzf go$VERSION.$OS-$ARCH.tar.gz
 
-➭ Choose the archive file appropriate for your installation. 
+    &nbsp;
 
-- If you are installing Go version 
-  1.2.1 for 64-bit x86 on Linux,The archive you want is called go1.2.1.linux-amd64.tar.gz
+2. Choose the archive file appropriate for your installation. 
+  
+    ➭ If you are installing Go version 1.2.1 for 64-bit x86 on Linux,
 
-➭ Add /usr/local/go/bin to the PATH environment variable. You can do this by adding this line to your 
-  /etc/profile (for a system-wide installation) or $HOME/.profile:
+    ➭ The archive you want is called `go1.2.1.linux-amd64.tar.gz`
 
-```
-export PATH=$PATH:/usr/local/go/bin
-```
+    &nbsp;
+
+3. Add `/usr/local/go/bin` to the PATH environment variable. 
+
+   ➭ You can do this by adding this line to your /etc/profile (for a system-wide installation)
+
+   ➭ $HOME/.profile:
+
+   ➭ export PATH=$PATH:/usr/local/go/bin
+
 ### Installing to a custom location
 
 

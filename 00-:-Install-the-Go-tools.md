@@ -1,24 +1,25 @@
-## Linux    
-
 <a href="https://www.youtube.com/watch?v=PGq6CPff2EY&list=PLq9Ra239pNZC0MgMN4j6ZiPHv_c0UPnBX&index=2">
     <img src="https://www.youtube.com/yts/img/yt_1200-vfl4C3T0K.png" width="200" height="150" border="10"/> 
 </a>
 
+#### ◉  Linux, Mac OS X, and FreeBSD tarballs
 
 
-[Download the archive](https://golang.org/dl/) and extract it into /usr/local, creating a Go tree in /usr/local/go. For example:
+➭ [Download the archive](https://golang.org/dl/) and extract it into `/usr/local`, 
 
-```java
- tar -C /usr/local -xzf go$VERSION.$OS-$ARCH.tar.gz
+- creating a Go tree in `/usr/local/go` For example:
+
+- tar -C /usr/local -xzf go$VERSION.$OS-$ARCH.tar.gz
+
+➭ Choose the archive file appropriate for your installation. 
+
+- If you are installing Go version 
+  1.2.1 for 64-bit x86 on Linux,The archive you want is called go1.2.1.linux-amd64.tar.gz
+
+➭ Add /usr/local/go/bin to the PATH environment variable. You can do this by adding this line to your 
+  /etc/profile (for a system-wide installation) or $HOME/.profile:
+
 ```
-
-> Choose the archive file appropriate for your installation. For instance, if you are installing Go version 1.2.1 for 64-bit x86 on Linux, the archive you want is called go1.2.1.linux-amd64.tar.gz.
-
-(Typically these commands must be run as root or through sudo.)
-
-> Add /usr/local/go/bin to the PATH environment variable. You can do this by adding this line to your /etc/profile (for a system-wide installation) or $HOME/.profile:
-
-```java
 export PATH=$PATH:/usr/local/go/bin
 ```
 ### Installing to a custom location
@@ -28,7 +29,7 @@ export PATH=$PATH:/usr/local/go/bin
 
 > For example, if you installed Go to your home directory you should add commands like the following to $HOME/.profile:
 
-```java
+```
 export GOROOT=$HOME/go1.X
 export PATH=$PATH:$GOROOT/bin
 ```

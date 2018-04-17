@@ -2,35 +2,35 @@
     <img src="https://www.youtube.com/yts/img/yt_1200-vfl4C3T0K.png" width="200" height="150" border="10"/> 
 </a>
 
- ◉  Linux, Mac OS X, and FreeBSD tarballs
+✰ <u>Linux, Mac OS X, and FreeBSD tarballs:</u>
 
 &nbsp;
 
 1. [Download the archive](https://golang.org/dl/) and extract it into `/usr/local`
 
-    ➭ creating a Go tree in `/usr/local/go` For example:
+   ➭ Creating a Go tree in `/usr/local/go` For example:
 
-    ➭ tar -C /usr/local -xzf go$VERSION.$OS-$ARCH.tar.gz
+   ➭ tar -C /usr/local -xzf go$VERSION.$OS-$ARCH.tar.gz
 
-    &nbsp;
+ &nbsp;
 
-2. Choose the archive file appropriate for your installation. 
+ 2. Choose the archive file appropriate for your installation. 
   
-    ➭ If you are installing Go version 1.2.1 for 64-bit x86 on Linux,
+    ➭ If you are installing Go version 1.10.1 for 64-bit x86 on Linux,
 
-    ➭ The archive you want is called `go1.2.1.linux-amd64.tar.gz`
+    ➭ The archive you want is called go1.10.1.linux-amd64.tar.gz 
 
-    &nbsp;
+&nbsp;
 
-3. Add `/usr/local/go/bin` to the PATH environment variable. 
+ 3. Add `/usr/local/go/bin` to the PATH environment variable. 
 
-   ➭ You can do this by adding this line to your /etc/profile (for a system-wide installation)
+    ➭ You can do this by adding this line to your /etc/profile (for a system-wide installation)
 
-   ➭ $HOME/.profile:
+    ➭ $HOME/.profile:
 
-   ➭ export PATH=$PATH:/usr/local/go/bin
+    ➭ export PATH=$PATH:/usr/local/go/bin
 
-### Installing to a custom location
+✰ <u>Installing to a custom location</u>
 
 
 > The Go binary distributions assume they will be installed in `/usr/local/go`, but it is possible to install the Go tools to a different location. In this case you must set the `GOROOT` environment variable to point to the directory in which it was installed.

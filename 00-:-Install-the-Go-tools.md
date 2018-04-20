@@ -6,19 +6,21 @@
 
 &nbsp;
 
-1. [Download the archive](https://golang.org/dl/) and extract it into `/usr/local`
+* [Download the archive](https://golang.org/dl/) and extract it into `/usr/local`
 
-   ➭ Creating a Go tree in `/usr/local/go` For example:
+   * Creating a Go tree in `/usr/local/go` For example:
 
-   ➭ tar -C /usr/local -xzf go$VERSION.$OS-$ARCH.tar.gz
+     ```
+     tar -C /usr/local -xzf go$VERSION.$OS-$ARCH.tar.gz
+     ```
 
  &nbsp;
 
- 2. Choose the archive file appropriate for your installation. 
+* Choose the archive file appropriate for your installation. 
   
-    ➭ If you are installing Go version 1.10.1 for 64-bit x86 on Linux,
+   * If you are installing Go version 1.10.1 for 64-bit x86 on Linux,
 
-    ➭ The archive you want is called go1.10.1.linux-amd64.tar.gz 
+   * The archive you want is called go1.10.1.linux-amd64.tar.gz 
 
 &nbsp;
 

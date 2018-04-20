@@ -29,14 +29,17 @@
 ✰ <u>Installing to a custom location</u>
 
 
-> The Go binary distributions assume they will be installed in `/usr/local/go`, but it is possible to install the Go tools to a different location. In this case you must set the `GOROOT` environment variable to point to the directory in which it was installed.
+* The Go binary distributions assume they will be installed in `/usr/local/go`.
 
-> For example, if you installed Go to your home directory you should add commands like the following to $HOME/.profile:
+* It is possible to install the Go tools to a different location. In this case you must set the `GOROOT` 
+  environment variable to point to the directory in which it was installed.
 
-```
-export GOROOT=$HOME/go1.X
-export PATH=$PATH:$GOROOT/bin
-```
+* If you installed Go to your home directory you should add commands like the following to `$HOME/.profile`
+
+   ```
+     export GOROOT=$HOME/go1.X
+     export PATH=$PATH:$GOROOT/bin
+   ```
 
 ### Test your installation
 

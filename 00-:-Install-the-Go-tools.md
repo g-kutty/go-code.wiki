@@ -19,7 +19,7 @@
 
    * Add `/usr/local/go/bin` to the PATH environment variable. 
 
-   * You can do this by adding this line to your /etc/profile (for a system-wide installation) or 
+   * You can do this by adding this line to your `/etc/profile` (for a system-wide installation) or 
      `$HOME/.profile`
 
       ```
